@@ -1,0 +1,7 @@
+/DOCUMENTATION.md
+/URDF_RVIZ_SETUP.md
+
+/build/
+/install/
+/log/
+__pycache__/
