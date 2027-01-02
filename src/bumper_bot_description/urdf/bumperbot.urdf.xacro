@@ -1,6 +1,11 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="bumperbot">
-    <xacro:include filename="$(find bumper_bot_description)/urdf/bumperbot_gazebo.xacro"/>    <link name="base_footprint"/>
+    <xacro:arg name="is_ignition" default="true"/>    
+    
+    <xacro:include filename="$(find bumper_bot_description)/urdf/bumperbot_gazebo.xacro"/>   
+    <xacro:include filename="$(find bumper_bot_description)/urdf/bumperbot_ros2_control.xacro"/>   
+
+    <link name="base_footprint"/>
     <link name="base_link">
         <inertial>
         <origin xyz="0 0 0.04" rpy="0.0 0.25 0.3" />
